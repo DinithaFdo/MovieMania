@@ -1,0 +1,31 @@
+# Gradle and Build Files
+.gradle/
+build/
+*/build/
+
+# Local Configuration (Contains local paths and sometimes secrets)
+local.properties
+
+# IDE and Editor Files
+.idea/
+.vscode/
+.kotlin/
+*.iml
+*.ipr
+*.iws
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Keystore files (Never commit these for security reasons)
+*.jks
+*.keystore
+
+# Log Files
+*.log
